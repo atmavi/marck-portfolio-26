@@ -21,3 +21,26 @@ export const experienceData = [
     ]
   }
 ];
+
+export const metricsData = [
+  {
+    value: "2+",
+    label: "Years Experience",
+    sub: "freelance since 2021, enterprise since 2024."
+  },
+  {
+    value: "8",
+    label: "Languages",
+    sub: "JS, TS, Java, C, Python, Kotlin, SQL, HTML/CSS."
+  },
+  {
+    value: "6",
+    label: "Frameworks",
+    sub: "React, Angular, Next.js, Nuxt.js, Node.js, Spring Boot."
+  },
+  {
+    value: "3",
+    label: "Featured Projects",
+    sub: "task management, sustainability tracking, productivity tools."
+  }
+];
