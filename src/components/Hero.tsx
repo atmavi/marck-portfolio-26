@@ -1,31 +1,33 @@
 export default function Hero() {
   return (
-    <section className="grid grid-cols-1 lg:grid-cols-[1.45fr_0.55fr] gap-9 lg:gap-16 items-end mb-24">
-      {/* Main Copy */}
-      <div className="hero-copy">
-        <h1 className="font-serif font-medium text-[46px] lg:text-[clamp(60px,7.4vw,106px)] leading-[1.05] tracking-[-0.6px] lg:tracking-[-1.2px] text-near-black mb-7">
-          Building interfaces on warm <span className="text-brand">paper</span>.
+    <section className="pt-20 pb-16">
+      {/* Title & Name Group */}
+      <div className="flex flex-col gap-2 mb-8">
+        <span className="font-sans text-[13px] font-medium tracking-[1.5px] uppercase text-stone">
+          Fullstack Developer
+        </span>
+        <h1 className="font-serif font-medium text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-2px] text-near-black">
+          Marck <br />
+          <span className="text-brand">Atanante.</span>
         </h1>
-        <p className="font-serif font-medium text-[17px] lg:text-[21px] leading-relaxed text-olive max-w-[38ch]">
-          Front-End Engineer crafting responsive, accessible web applications with modern frameworks and a focus on clean code.
-        </p>
       </div>
 
-      {/* Decorative Status Tokens */}
-      <div className="flex flex-row flex-wrap lg:flex-col gap-3.5 items-start lg:items-end font-mono text-[11px] tracking-wider text-stone uppercase">
-        <TokenRow value="8" label="Languages" />
-        <TokenRow value="6" label="Frameworks" />
-        <TokenRow value="2" label="Roles · Active" />
+      {/* The CTA Group */}
+      <div className="flex flex-wrap gap-4 items-center">
+        <a 
+          href="#projects" 
+          className="bg-brand text-white px-8 py-4 rounded-sm font-sans text-[13px] font-semibold uppercase tracking-[1.5px] hover:bg-brand-light hover:-translate-y-0.5 transition-all shadow-md active:translate-y-0"
+        >
+          View Projects
+        </a>
+        
+        <a 
+          href="mailto:morttpc1@gmail.com" 
+          className="border border-warm-sand text-near-black px-8 py-4 rounded-sm font-sans text-[13px] font-semibold uppercase tracking-[1.5px] hover:bg-ivory transition-all"
+        >
+          Get in Touch
+        </a>
       </div>
     </section>
-  );
-}
-
-function TokenRow({ value, label }: { value: string; label: string }) {
-  return (
-    <span className="inline-flex items-center gap-2.5 bg-ivory border border-warm-sand rounded-md px-3.5 py-2.5 tabular-nums">
-      <b className="text-brand font-medium font-serif text-sm">{value}</b>
-      <span className="font-sans lowercase first-letter:uppercase">{label}</span>
-    </span>
   );
 }
