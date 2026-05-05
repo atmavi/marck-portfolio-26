@@ -7,6 +7,7 @@ import Skills from "../components/chapters/Skills";
 import Experience from "../components/chapters/Experience";
 import Projects from "../components/chapters/Projects";
 import Education from "../components/chapters/Education";
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
@@ -23,6 +24,8 @@ export default function Home() {
           <Education />
         </section>
       </Shell>
+
+      <Footer />
     </div>
   );
 }

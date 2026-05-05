@@ -105,3 +105,18 @@ export const educationData = {
     "Mobile Development"
   ]
 };
+
+// src/data/portfolio.ts
+
+export const footerData = {
+  contact: [
+    { label: "morttpc1@gmail.com", href: "mailto:morttpc1@gmail.com" },
+    { label: "+63 993 925 9177", href: "tel:+639939259177" },
+    { label: "San Fernando", sub: "Pampanga, Philippines", href: "#" },
+  ],
+  links: [
+    { label: "morttpc1.github.io", sub: "/portfolio", href: "https://morttpc1.github.io/portfolio" },
+    { label: "Resume", sub: "PDF available", href: "#" },
+    { label: "References", sub: "upon request", href: "#" },
+  ]
+};
