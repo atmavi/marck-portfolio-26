@@ -1,26 +1,19 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  /* This defines the utility 'bg-parchment' and 'text-brand' */
+  --color-parchment: #f5f4ed;
+  --color-ivory: #faf9f5;
+  --color-brand: #1b365d;
+  --color-brand-light: #2d5a8a;
+  --color-near-black: #141413;
+  --color-olive: #504e49;
+  --color-stone: #6b6a64;
+  --color-warm-sand: #e8e6dc;
+  --color-border-soft: #e5e3d8;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Reference your Next.js font variables */
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
 }

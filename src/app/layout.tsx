@@ -1,3 +1,4 @@
+import "./globals.css";
 import { Source_Serif_4, Source_Sans_3, JetBrains_Mono } from 'next/font/google';
 
 const serif = Source_Serif_4({ subsets: ['latin'], variable: '--font-serif' });
