@@ -5,6 +5,7 @@ import Metrics from "../components/Metrix";
 import Shell from "../components/Shell";
 import Skills from "../components/chapters/Skills";
 import Experience from "../components/chapters/Experience";
+import Projects from "../components/chapters/Projects";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <section className="flex flex-col mb-24">
           <Experience />
           <Skills />
+          <Projects />
         </section>
       </Shell>
     </div>

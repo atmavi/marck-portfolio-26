@@ -68,3 +68,25 @@ export const skillsData = {
     ],
   },
 };
+
+// src/data/portfolio.ts
+
+export const projectsData = {
+  items: [
+    {
+      title: "Puppy Planner",
+      description: "A task management app built with Nuxt.js and Tailwind CSS. Organize daily workflows with a clean, intuitive interface.",
+      stack: "Nuxt.js + Tailwind CSS"
+    },
+    {
+      title: "Sustainability Tracker",
+      description: "A web application for tracking carbon footprint with React and Chart.js. Visualize environmental impact through interactive data dashboards.",
+      stack: "React + Chart.js"
+    },
+    {
+      title: "Task Tracker",
+      description: "A task management tool built with React, TypeScript, and Tailwind CSS. Type-safe productivity with a modern component architecture.",
+      stack: "React + TypeScript + Tailwind CSS"
+    }
+  ]
+};
