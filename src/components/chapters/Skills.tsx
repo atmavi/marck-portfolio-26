@@ -8,7 +8,7 @@ export default function Skills() {
       title="Technical Skills" 
       lede="A full-stack toolkit, front-end focused."
     >
-      <div className="flex flex-col gap-6">
+      <div id="skills" className="flex flex-col gap-6">
         {skillsData.categories.map((cat, idx) => (
           <div key={idx}>
             <p className="mb-3">

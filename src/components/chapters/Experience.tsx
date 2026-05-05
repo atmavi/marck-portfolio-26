@@ -8,7 +8,7 @@ export default function Experience() {
       title="Experience" 
       lede="Enterprise engineering and freelance development in parallel."
     >
-      <div className="flex flex-col gap-8">
+      <div id="experience" className="flex flex-col gap-8">
         {experienceData.map((job, index) => (
           <div key={index}>
             <p className="mb-2">
