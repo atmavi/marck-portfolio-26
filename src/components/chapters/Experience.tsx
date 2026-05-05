@@ -14,8 +14,8 @@ export default function Experience() {
                 </p>
                 <ul className="space-y-2">
                     <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Develop, test, and maintain software solutions for enterprise clients.</li>
-                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Build responsive, user-facing interfaces using modern frameworks.[cite: 1]</li>
-                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Collaborate with cross-functional teams to deliver scalable applications.[cite: 1]</li>
+                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Build responsive, user-facing interfaces using modern frameworks.</li>
+                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Collaborate with cross-functional teams to deliver scalable applications.</li>
                 </ul>
             </div>
 
@@ -25,8 +25,8 @@ export default function Experience() {
                     <strong className="text-near-black font-medium">Creative Lifelong Learner</strong> — <strong className="text-near-black font-medium">Freelance</strong> · Sep 2021 – Present
                 </p>
                 <ul className="space-y-2">
-                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Design and develop scalable web applications with modern frameworks.[cite: 1]</li>
-                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Build responsive UIs with focus on performance and accessibility.[cite: 1]</li>
+                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Design and develop scalable web applications with modern frameworks.</li>
+                    <li className="relative pl-4 before:content-['–'] before:absolute before:left-0 before:text-brand">Build responsive UIs with focus on performance and accessibility.</li>
                 </ul>
             </div>
 
