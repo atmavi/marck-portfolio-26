@@ -90,3 +90,18 @@ export const projectsData = {
     }
   ]
 };
+
+// src/data/portfolio.ts
+
+export const educationData = {
+  degree: "Bachelor of Science in Information Technology",
+  institution: "City College of San Fernando",
+  period: "Jul 2019 – May 2023",
+  courses: [
+    "Web Development",
+    "Database Systems",
+    "Software Engineering",
+    "Data Structures & Algorithms",
+    "Mobile Development"
+  ]
+};

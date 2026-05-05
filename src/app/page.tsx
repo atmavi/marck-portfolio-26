@@ -6,6 +6,7 @@ import Shell from "../components/Shell";
 import Skills from "../components/chapters/Skills";
 import Experience from "../components/chapters/Experience";
 import Projects from "../components/chapters/Projects";
+import Education from "../components/chapters/Education";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
           <Experience />
           <Skills />
           <Projects />
+          <Education />
         </section>
       </Shell>
     </div>
