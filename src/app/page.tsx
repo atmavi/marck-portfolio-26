@@ -1,13 +1,13 @@
+import Hero from "../components/Hero";
+import Manifesto from "../components/Manifesto";
 import Shell from "../components/Shell";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
+    <div className="flex flex-col flex-1 items-center justify-center">
       <Shell>
-        <h1 className="text-4xl font-bold mb-4">Welcome to My Portfolio</h1>
-        <p className="text-lg text-gray-700 dark:text-gray-300">
-          Explore my projects and experience in web development.
-        </p>
+        <Hero/>
+        <Manifesto/>
       </Shell>
     </div>
   );
