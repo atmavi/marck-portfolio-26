@@ -14,7 +14,7 @@ export default function Home() {
         <Manifesto />
         <Metrics />
 
-        <section className="flex flex-col gap-[72px] mb-24">
+        <section className="flex flex-col mb-24">
           <Experience />
           <Skills />
         </section>
