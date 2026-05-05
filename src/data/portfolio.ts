@@ -44,3 +44,27 @@ export const metricsData = [
     sub: "task management, sustainability tracking, productivity tools."
   }
 ];
+
+export const skillsData = {
+  categories: [
+    {
+      label: "Languages",
+      skills: ["JavaScript", "TypeScript", "Java", "C", "Python", "Kotlin", "SQL", "HTML/CSS"],
+    },
+    {
+      label: "Frameworks & Libraries",
+      skills: ["React", "Angular", "Next.js", "Nuxt.js", "Node.js", "Spring Boot"],
+    },
+    {
+      label: "Databases & Tools",
+      skills: ["MySQL", "PostgreSQL", "MongoDB", "Git", "Docker", "Jira", "Figma"],
+    },
+  ],
+  methodology: {
+    title: "Methodology",
+    lines: [
+      { text: "Agile · TDD · Clean Architecture", highlight: true },
+      { text: "Responsive design, accessibility-first,\n  component-driven development.", highlight: false },
+    ],
+  },
+};
