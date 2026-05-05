@@ -1,5 +1,5 @@
-import { Chapter } from "../components/Chapter";
-import { skillsData } from "../data/portfolio";
+import { Chapter } from "../Chapter";
+import { skillsData } from "../../data/portfolio";
 
 export default function Skills() {
   return (

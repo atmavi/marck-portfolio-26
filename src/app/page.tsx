@@ -3,7 +3,7 @@ import Hero from "../components/Hero";
 import Manifesto from "../components/Manifesto";
 import Metrics from "../components/Metrix";
 import Shell from "../components/Shell";
-import Skills from "../components/Skills";
+import Skills from "../components/chapters/Skills";
 import Experience from "../components/chapters/Experience";
 
 export default function Home() {
