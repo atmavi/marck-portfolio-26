@@ -110,9 +110,9 @@ export const educationData = {
 
 export const footerData = {
   contact: [
-    { label: "morttpc1@gmail.com", href: "mailto:morttpc1@gmail.com" },
-    { label: "+63 993 925 9177", href: "tel:+639939259177" },
-    { label: "San Fernando", sub: "Pampanga, Philippines", href: "#" },
+    { label: "dev.maviat.com", href: "mailto:dev.maviat@gmail.com" },
+    { label: "+63 905 448 8506", href: "tel:+639054488506" },
+    { label: "Santo Tomas", sub: "Batangas, Philippines", href: "#" },
   ],
   links: [
     { label: "morttpc1.github.io", sub: "/portfolio", href: "https://morttpc1.github.io/portfolio" },
