@@ -120,3 +120,10 @@ export const footerData = {
     { label: "References", sub: "upon request", href: "#" },
   ]
 };
+
+export const navLinks = [
+  { label: "Experience", href: "#experience" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Education", href: "#education" },
+];
